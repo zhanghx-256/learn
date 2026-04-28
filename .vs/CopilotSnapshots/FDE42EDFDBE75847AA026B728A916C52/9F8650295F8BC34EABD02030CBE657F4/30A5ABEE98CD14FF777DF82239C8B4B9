@@ -1,0 +1,39 @@
+﻿#define _CRT_SECURE_NO_WARNINGS
+#include<stdio.h>
+float average(float* p, int n) {
+	float* p_end;
+	float sum = 0;
+	p_end = p + n - 1;
+	for (; p <= p_end; p++) {
+		sum += (*p);
+	}
+	return sum / n;
+}
+static void search(float (*p)[4], int n) {
+	float sum = 0;
+	for (int j = 0; j < n; j++) {
+		int flag = 0;
+		for (int i = 0; i < 4; i++) {
+			if (*(*(p + j) + i) < 60) flag = 1;
+		}
+		if (flag == 1) {
+			for (int i = 0; i < 4; i++) {
+				printf("%f ", *(*(p + j) + i));
+			}
+		}
+	}
+}
+int main() {
+	float score[3][4] = { {65,67,70,60},{80,87,90,81},{90,99,100,98} };
+	int n;
+	float* p = &score[0][0];
+	scanf("%d",&n);
+	printf("%f\n", average(p, 12));
+	//for (int i = 0; i < 4; i++) {
+	//	printf("%f ", *(*(score + n) + i));
+	//}
+	//putchar('\n');
+	//printf("%f\n", search(score, n));
+	search(score, n);
+	return 0;
+}

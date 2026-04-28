@@ -1,0 +1,86 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Lenovo\\source\\repos\\\u521D\u8BD5\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6A601673-7143-46E3-A0DD-3FF3CB2AE2AE}|\u521D\u8BD5\\\u521D\u8BD5.vcxproj|C:\\Users\\Lenovo\\source\\repos\\\u521D\u8BD5\\\u521D\u8BD5\\\u5927\u6570\u4E58\u6CD5.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{6A601673-7143-46E3-A0DD-3FF3CB2AE2AE}|\u521D\u8BD5\\\u521D\u8BD5.vcxproj|solutionrelative:\u521D\u8BD5\\\u5927\u6570\u4E58\u6CD5.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6A601673-7143-46E3-A0DD-3FF3CB2AE2AE}|\u521D\u8BD5\\\u521D\u8BD5.vcxproj|C:\\Users\\Lenovo\\source\\repos\\\u521D\u8BD5\\\u521D\u8BD5\\\u77E9\u9635.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{6A601673-7143-46E3-A0DD-3FF3CB2AE2AE}|\u521D\u8BD5\\\u521D\u8BD5.vcxproj|solutionrelative:\u521D\u8BD5\\\u77E9\u9635.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6A601673-7143-46E3-A0DD-3FF3CB2AE2AE}|\u521D\u8BD5\\\u521D\u8BD5.vcxproj|C:\\Users\\Lenovo\\source\\repos\\\u521D\u8BD5\\\u521D\u8BD5\\\u94FE\u8868\u57FA\u7840\u64CD\u4F5C.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{6A601673-7143-46E3-A0DD-3FF3CB2AE2AE}|\u521D\u8BD5\\\u521D\u8BD5.vcxproj|solutionrelative:\u521D\u8BD5\\\u94FE\u8868\u57FA\u7840\u64CD\u4F5C.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6A601673-7143-46E3-A0DD-3FF3CB2AE2AE}|\u521D\u8BD5\\\u521D\u8BD5.vcxproj|C:\\Users\\Lenovo\\source\\repos\\\u521D\u8BD5\\\u521D\u8BD5\\\u53D6\u6700\u5927\u503C.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{6A601673-7143-46E3-A0DD-3FF3CB2AE2AE}|\u521D\u8BD5\\\u521D\u8BD5.vcxproj|solutionrelative:\u521D\u8BD5\\\u53D6\u6700\u5927\u503C.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "\u77E9\u9635.c",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\\u521D\u8BD5\\\u521D\u8BD5\\\u77E9\u9635.c",
+              "RelativeDocumentMoniker": "\u521D\u8BD5\\\u77E9\u9635.c",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\\u521D\u8BD5\\\u521D\u8BD5\\\u77E9\u9635.c",
+              "RelativeToolTip": "\u521D\u8BD5\\\u77E9\u9635.c",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
+              "WhenOpened": "2026-04-18T13:06:03.84Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "\u5927\u6570\u4E58\u6CD5.c",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\\u521D\u8BD5\\\u521D\u8BD5\\\u5927\u6570\u4E58\u6CD5.c",
+              "RelativeDocumentMoniker": "\u521D\u8BD5\\\u5927\u6570\u4E58\u6CD5.c",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\\u521D\u8BD5\\\u521D\u8BD5\\\u5927\u6570\u4E58\u6CD5.c",
+              "RelativeToolTip": "\u521D\u8BD5\\\u5927\u6570\u4E58\u6CD5.c",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
+              "WhenOpened": "2026-04-18T12:37:08.878Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "\u94FE\u8868\u57FA\u7840\u64CD\u4F5C.c",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\\u521D\u8BD5\\\u521D\u8BD5\\\u94FE\u8868\u57FA\u7840\u64CD\u4F5C.c",
+              "RelativeDocumentMoniker": "\u521D\u8BD5\\\u94FE\u8868\u57FA\u7840\u64CD\u4F5C.c",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\\u521D\u8BD5\\\u521D\u8BD5\\\u94FE\u8868\u57FA\u7840\u64CD\u4F5C.c",
+              "RelativeToolTip": "\u521D\u8BD5\\\u94FE\u8868\u57FA\u7840\u64CD\u4F5C.c",
+              "ViewState": "AgIAACEBAAAAAAAAAAAAADoBAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
+              "WhenOpened": "2026-04-11T11:52:55.897Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "\u53D6\u6700\u5927\u503C.c",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\\u521D\u8BD5\\\u521D\u8BD5\\\u53D6\u6700\u5927\u503C.c",
+              "RelativeDocumentMoniker": "\u521D\u8BD5\\\u53D6\u6700\u5927\u503C.c",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\\u521D\u8BD5\\\u521D\u8BD5\\\u53D6\u6700\u5927\u503C.c",
+              "RelativeToolTip": "\u521D\u8BD5\\\u53D6\u6700\u5927\u503C.c",
+              "ViewState": "AgIAAJISAAAAAAAAAAAAAG4SAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
+              "WhenOpened": "2026-04-10T09:49:53.814Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
